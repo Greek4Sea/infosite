@@ -36,7 +36,7 @@ export default function Home() {
               Clínica Tepati — assisting in patient intake, labs, and day-to-day operations to understand where technology could truly help.
             </p>
             <p>
-              Every decision in CIVIC’s design reflects real workflows, not imagined ones. Piloting at Tepati ensures we continue to refine the platform based on
+              Every decision in CIVIC&rsquo;s design reflects real workflows, not imagined ones. Piloting at Tepati ensures we continue to refine the platform based on
               what matters most: usability, clarity, and time saved.
             </p>
           </div>
@@ -45,12 +45,12 @@ export default function Home() {
         {/* Vision Section */}
         <section className="py-16 px-6 bg-gray-50 text-center">
           <div className="max-w-3xl mx-auto space-y-6">
-            <h2 className="text-3xl font-bold text-blue-700">A Glimpse Into CIVIC’s Future</h2>
+            <h2 className="text-3xl font-bold text-blue-700">A Glimpse Into CIVIC&rsquo;s Future</h2>
             <p>
-              CIVIC is more than a single app — it's a flexible ecosystem of clinic-first tools. Each module is self-contained, customizable, and purpose-built.
+              CIVIC is more than a single app — it&apos;s a flexible ecosystem of clinic-first tools. Each module is self-contained, customizable, and purpose-built.
             </p>
             <p>
-              Whether it's multilingual intake, referral tracking, inventory logging, or patient education — CIVIC will adapt to how clinics operate, not the other way around.
+              Whether it&apos;s multilingual intake, referral tracking, inventory logging, or patient education — CIVIC will adapt to how clinics operate, not the other way around.
             </p>
           </div>
         </section>
@@ -69,10 +69,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* What’s Next */}
+        {/* What&rsquo;s Next */}
         <section className="py-16 px-6 text-center bg-gray-50">
           <div className="max-w-3xl mx-auto">
-            <h2 className="text-3xl font-bold text-blue-700 mb-4">What’s Ahead</h2>
+            <h2 className="text-3xl font-bold text-blue-700 mb-4">What&rsquo;s Ahead</h2>
             <p className="text-lg">
               CIVIC will be presented at the 2025 Annual Society of Student-Run Free Clinics Conference to over 470 clinics. Through Civica Health,
               the platform will be offered free of charge to student-run and volunteer-based clinics across the country. As CIVIC grows, future versions will integrate AI-driven tools to further assist in clinical workflows, improve efficiency, and enhance decision-making support.
@@ -85,11 +85,11 @@ export default function Home() {
           <div className="max-w-2xl mx-auto space-y-4">
             <h2 className="text-3xl font-bold text-blue-700">Meet the Founder</h2>
             <p>
-              My name is Pagkratios tagkopoulos, and I founded Civica Health to combine my passion for AI and healthcare into something meaningful.
+              My name is Pagkratios Tagkopoulos, and I founded Civica Health to combine my passion for AI and healthcare into something meaningful.
               I saw firsthand the dedication and chaos within free clinics — and realized that technology, when built with purpose, could make their mission easier to carry.
             </p>
             <p>
-              CIVIC is my way of having an impact: by building something not for the market, but for the people.
+              CIVIC is my way of giving back: by building something not for the market, but for the movement.
             </p>
           </div>
         </section>
@@ -112,7 +112,7 @@ export default function Home() {
         {/* Footer CTA */}
         <footer className="bg-blue-700 text-white py-8 text-center">
           <p className="text-md font-medium">
-            Have questions or ideas? <a href="mailto:pagkratis@gmail.com" className="underline">Let's connect</a>.
+            Have questions or ideas? <a href="mailto:pagkratis@gmail.com" className="underline">Let&rsquo;s connect</a>.
           </p>
         </footer>
       </main>
