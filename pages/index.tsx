@@ -31,7 +31,7 @@ export default function Home() {
         <section id="mission" className="py-20 px-6 text-center">
           <div className="max-w-3xl mx-auto space-y-4">
             <h2 className="text-3xl font-bold text-blue-700">Our Mission</h2>
-            <p className="text-lg">Empower America&apos;s free clinics with intuitive, affordable technology that streamlines care, saves precious volunteer hours, and meets patients where they are.</p>
+            <p className="text-lg"> Change healthcare with AI, one clinic at a time.</p>
           </div>
         </section>
 
@@ -52,7 +52,7 @@ export default function Home() {
               <div className="grid grid-cols-2 gap-4 text-sm">
                 <div className="p-4 rounded bg-gray-50">Modular</div>
                 <div className="p-4 rounded bg-gray-50">Multilingual</div>
-                <div className="p-4 rounded bg-gray-50">Secure</div>
+                <div className="p-4 rounded bg-gray-50">Ease of use</div>
                 <div className="p-4 rounded bg-gray-50">Low‑maintenance</div>
               </div>
             </div>
@@ -66,18 +66,9 @@ export default function Home() {
             <p className="text-lg">CIVIC will evolve into a flexible ecosystem of plug‑and‑play modules — from multilingual intake to AI‑powered triage support — each clinic activating only what they need.</p>
             <div className="grid md:grid-cols-3 gap-6 text-left">
               <div className="p-6 bg-white rounded-lg shadow">
-                <h4 className="font-semibold text-blue-600 mb-2">Feedback‑Driven Modules</h4>
-                <p className="text-sm">New tools released continuously based on real clinic feedback.</p>
+                <h4 className="font-semibold text-blue-600 mb-2">Inventory + Supply</h4>
+                <p className="text-sm">Track donations, usage, and expirations effortlessly.</p>
               </div>
-              <div className="p-6 bg-white rounded-lg shadow">
-                <h4 className="font-semibold text-blue-600 mb-2">Low‑Maintenance Design</h4>
-                <p className="text-sm">Cloud‑hosted, lightweight, and effortless to keep running.</p>
-              </div>
-              <div className="p-6 bg-white rounded-lg shadow">
-                <h4 className="font-semibold text-blue-600 mb-2">AI Insights (Future)</h4>
-                <p className="text-sm">Surface trends and decision support while protecting privacy.</p>
-              </div>
-            </div>
               <div className="p-6 bg-white rounded-lg shadow">
                 <h4 className="font-semibold text-blue-600 mb-2">Referral Navigator</h4>
                 <p className="text-sm">Ensure patients never fall through the cracks post‑visit.</p>
@@ -126,7 +117,7 @@ export default function Home() {
         <section className="py-20 px-6 text-center">
           <div className="max-w-2xl mx-auto space-y-6">
             <h2 className="text-3xl font-bold text-blue-700">Meet the Founder</h2>
-            <p>I&apos;m Pagkratios&nbsp;Tagkopoulos, a technologist driven by the belief that equitable healthcare starts with empowering those on the front lines. CIVIC is my commitment to turning that belief into sustainable impact.</p>
+            <p>I&apos;m Pagkratios Tagkopoulos, a technologist driven by the belief that equitable healthcare starts with empowering those on the front lines. CIVIC is my commitment to turning that belief into sustainable impact.</p>
           </div>
         </section>
 
@@ -135,12 +126,11 @@ export default function Home() {
           <div className="max-w-lg mx-auto space-y-6">
             <h2 className="text-3xl font-bold">Join the Pilot</h2>
             <p className="text-lg">Ready to shape the future of clinic tech? Register your interest below.</p>
-            <form className="space-y-4" action="https://formsubmit.co/pagkratis@gmail.com" method="POST">
-              <input type="hidden" name="_subject" value="New CIVIC Pilot Inquiry" />
+            <form className="space-y-4" action="https://formspree.io/f/your-form-id" method="POST">
               <input type="text" name="name" placeholder="Name" className="w-full p-3 rounded text-gray-900" required />
               <input type="email" name="email" placeholder="Email" className="w-full p-3 rounded text-gray-900" required />
               <input type="text" name="clinic" placeholder="Clinic (Optional)" className="w-full p-3 rounded text-gray-900" />
-              <button type="submit" className="bg-yellow-400 text-blue-900 font-semibold px-6 py-3 rounded hover:bg-yellow-500 transition">Submit</button>
+              <button type="submit" className="bg-white text-blue-700 font-semibold px-6 py-3 rounded hover:bg-gray-100 transition">Submit</button>
             </form>
           </div>
         </section>
