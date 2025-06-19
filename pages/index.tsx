@@ -112,7 +112,7 @@ export default function Home() {
         {/* Footer CTA */}
         <footer className="bg-blue-700 text-white py-8 text-center">
           <p className="text-md font-medium">
-            Have questions or ideas? <a href="mailto:pagkratis@gmail.com" className="underline">Let’s connect</a>.
+            Have questions or ideas? <a href="mailto:pagkratis@gmail.com" className="underline">Let's connect</a>.
           </p>
         </footer>
       </main>
