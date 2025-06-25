@@ -6,7 +6,7 @@ export default function Product() {
       <section className="py-24 px-6 text-center bg-white">
         <h2 className="text-4xl font-bold text-sky-700 mb-6">Built With — and For — Clinics</h2>
         <p className="max-w-3xl mx-auto text-lg mb-6">
-          We didn't guess. We listened. CIVIC was built by embedding in the clinic environment, shadowing doctors,
+          We didn&#39;t guess. We listened. CIVIC was built by embedding in the clinic environment, shadowing doctors,
           medical students, and volunteers in real time. Every insight we gained became a building block.
         </p>
         <p className="max-w-3xl mx-auto text-lg mb-10">
