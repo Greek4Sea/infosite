@@ -1,8 +1,14 @@
 import Link from 'next/link';
 import Head from 'next/head';
 import { useRouter } from 'next/router';
+import { ReactNode } from 'react';
 
-export default function Layout({ children, title = 'Civica Health' }) {
+type LayoutProps = {
+  children: ReactNode;
+  title?: string;
+};
+
+export default function Layout({ children, title = 'Civica Health' }: LayoutProps) {
   const { pathname } = useRouter();
 
   const navLink = (href: string, label: string) => (
