@@ -33,7 +33,7 @@ export default function Layout({ children, title = 'Civica Health' }: LayoutProp
             {navLink('/', 'Mission')}
             {navLink('/product', 'Product')}
             {navLink('/future', 'Future')}
-            {navLink('/founder', 'Founder')}
+            {navLink('/founder', 'Founders')}
             {navLink('/contact', 'Contact')}
             <Link
               href="/join"
