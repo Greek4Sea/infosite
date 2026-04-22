@@ -49,6 +49,11 @@ const MILESTONES = [
     description: 'Public launch with pilot program open to free clinics across the country.',
   },
   {
+    year: 'Mar 2026',
+    title: 'Team Milestone',
+    description: 'Grew our team to a total of 15 people.',
+  },
+  {
     year: '2026',
     title: 'Scale Nationwide',
     description: 'Expand to clinics in all 50 states with advanced AI-powered features.',
@@ -74,8 +79,8 @@ function useCounter(target: number, step: number, intervalMs: number) {
 }
 
 export default function Home() {
-  const clinicCount = useCounter(2, 1, 400);
-  const userCount = useCounter(80, 5, 30);
+  const clinicCount = useCounter(3, 1, 400);
+  const userCount = useCounter(200, 5, 30);
 
   return (
     <Layout title="CIVICA Health — Modern Software for Free Clinics">
